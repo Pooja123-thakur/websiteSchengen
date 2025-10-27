@@ -1,0 +1,123 @@
+.header-layout3 .menu-area {
+  position: relative;
+  background: rgba(7, 3, 39, 0.2);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  /* Large devices */
+}
+
+@media (max-width: 1199px) {
+  .header-layout3 .menu-area {
+    padding: 14px 0;
+  }
+}
+
+.header-layout3 .sticky-wrapper.sticky .menu-area {
+  -webkit-backdrop-filter: none;
+          backdrop-filter: none;
+  background-color: rgba(37, 99, 235, 0.895);;
+}
+
+.header-layout3 .main-menu > ul > li > a:before {
+  content: '';
+  position: absolute;
+  height: 1px;
+  left: 0;
+  background: var(--white-color);
+  width: 0%;
+  margin-top: 30px;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.header-layout3 .main-menu > ul > li > a:hover {
+  color: var(--white-color);
+}
+
+.header-layout3 .main-menu > ul > li > a:hover:before {
+  width: 100%;
+}
+
+.header-layout3 .main-menu ul li.menu-item-has-children > a:hover:after {
+  color: var(--black-color2);
+}
+
+.header-layout3 .header-logo {
+  padding: 0 70px;
+  /* Medium Large devices */
+  /* Extra small devices */
+}
+
+@media (max-width: 1399px) {
+  .header-layout3 .header-logo {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 1299px) {
+  .header-layout3 .header-logo {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 375px) {
+  .header-layout3 .header-logo {
+    padding: 0;
+    max-width: 150px;
+  }
+}
+
+.header-layout3 .header-right-button {
+  position: absolute;
+  top: 35px;
+  right: 72px;
+  /* Large devices */
+}
+
+@media (max-width: 1599px) {
+  .header-layout3 .header-right-button {
+    right: 10px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .header-layout3 .header-right-button {
+    top: 25px;
+    right: 20px;
+  }
+}
+
+@media (max-width: 1340px) {
+  .header-layout3 .header-right-button {
+    position: relative;
+  }
+  .header-layout3 .header-right-button .simple-btn {
+    display: none;
+  }
+}
+
+.header-layout3 .main-menu > ul > li {
+  margin: 0px 26px;
+  /* Medium Large devices */
+}
+
+@media (max-width: 1499px) {
+  .header-layout3 .main-menu > ul > li {
+    margin: 0 18px;
+  }
+}
+
+@media (max-width: 1299px) {
+  .header-layout3 .main-menu > ul > li {
+    margin: 0 14px;
+  }
+}
+
+.header-layout3 .main-menu > ul > li > a {
+  color: var(--white-color);
+  padding: 38.5px 0px;
+}
+
+.header-layout3 .main-menu > ul > li > a:after {
+  color: var(--white-color) !important;
+}
